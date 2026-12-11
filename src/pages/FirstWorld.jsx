@@ -111,7 +111,7 @@ const FirstWorld = () => {
             </p>
           </Step>
 
-          <Step title="Get a link" shotLabel="For Dylan: the Get a link page on WorldHub, with the world's Name, Only People I Allow, and Post it and get the link (needs a signed-in session).">
+          <Step title="Get a link">
             <p>
               Press <strong>Get a link</strong> and sign in. Give the world a name and press{' '}
               <strong>Post it and get the link</strong>. You’re back in your world, and it has an address anyone can

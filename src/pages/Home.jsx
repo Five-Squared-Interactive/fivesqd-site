@@ -79,7 +79,7 @@ const Home = () => {
         light
         flip
         title="Make it, send it."
-        figure={<Slot label="For Dylan: the Get a link page after posting, with the world's name and the link it made (needs a signed-in session)." ratio="16 / 9" />}
+        figure={<img className="feature-photo" src="/images/webverse-make-it-a-place.webp" alt="WebVerse's card for a model just opened, inside the room: the light and sky, Start here, Add a door, and Get a link" width="820" height="1020" loading="lazy" style={{ maxHeight: '480px', width: 'auto', margin: '0 auto', display: 'block' }} />}
       >
         Drop it in, press Get a link. Paste it anywhere people read.
       </Feature>
