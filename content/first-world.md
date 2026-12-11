@@ -1,104 +1,84 @@
-# Make a world from Blender (/first-world)
+# Make a world (/first-world)
 
-The add-on's own page (founder, 2026-10-24): the maker's pitch on top,
-the full guide below. No audience label or kicker (founder, 2026-11-11).
-This file is the words twin of `src/pages/FirstWorld.jsx`; keep them in
-step. Every button name below was checked against the add-on's source
-and the shipped zip on 2026-11-11 (see content/README.md, facts).
+The guide (founder, 2026-10-24: the pitch on top, the full guide below).
+No audience label or kicker. The way in is WebVerse: drop a model, press
+Get a link. Publishing from inside Blender with the add-on is the second
+way, lower down, with its whole guide. This file is the words twin of
+`src/pages/FirstWorld.jsx`; keep them in step. The WebVerse button and
+field names were read from the live page on 2026-12-11; each file kind
+in "What you can drop in" except .skp was opened on the live page that
+day.
 
 ## Hero (text left, recording right)
 
 **A render flattens what you built.**
 
-Send the place instead. Press Save and Publish in Blender and your scene
-becomes a link. Anyone who opens it walks around inside, on a phone or a
-laptop, with whoever else is there. Nothing for them to install.
+Drop your model into WebVerse, get a link, and people walk around in it.
 
-[Get the add-on]({ADDON_URL}) · [Explore worlds on WorldHub](https://www.worldhub.me/)
-*(Founder, 2026-11-13: "See it in action" became "Explore worlds on
-WorldHub" everywhere.)*
-Free and open source. Blender 4.5 or newer.
+[Open WebVerse](https://webverse.fivesqd.com/) · [Explore worlds on WorldHub](https://www.worldhub.me/)
 
-*(Recording: the same loop as the home page, `public/video/hero-2026-11-13d.webm`.)*
+WebVerse opens 3D worlds in your browser, on any device. Nothing to install.
 
-## Three steps from your scene to a link
+*(Recording: the same loop as the home page, `public/video/hero-2026-12-11.webm`.
+Was: Get the add-on first; the add-on moved down to the second way.)*
 
-Three tiles, each with a picture slot:
-1. **Install the add-on.** Blender 4.5 or newer. Sign in once with Google,
-   GitHub or an emailed link. *(Picture: the Add-ons list with the VEML
-   add-on ticked, the same screenshot the Install step uses.)*
-2. **Press Save and Publish.** Your scene becomes a world at its own web
-   address and opens in your browser. *(Picture: the box after the press,
-   World Address filled in.)*
+## Three steps from your model to a link
+
+Three text tiles:
+1. **Drop it in.** Open WebVerse and drop your file on it. You're
+   standing in it a moment later. Nothing to install.
+2. **Press Get a link.** Sign in once with Google, GitHub or a link we
+   email you. Your world goes up on WorldHub.
 3. **Send the link.** Paste it in a message. Whoever taps it walks in.
-   *(Picture: the loft at phone size with the two sticks, the same
-   screenshot the Walking around step uses.)*
 
 ## The full guide
 
-Every step, with what you will see on screen. The steps carry no numbers
-of their own; the three tiles above are the numbering. The Blender
-screenshots (Add-ons list, Sign In, Save as My World, Only People I Allow
-with two example viewers, VEML Entry Point, the Link field) were taken on
-2026-11-12 from the loft scene in Blender 4.5 by a script that switched
-the panels and scrolled; the browser-tab and phone pictures are still
-slots.
+Every step, with what you will see on screen.
 
-### What you need
+### What you can drop in
 
-- Blender 4.5 or newer, free from blender.org.
-- The add-on: [download]({ADDON_URL}). It uses Node.js to build your world;
-  if Node.js is not installed, the panel offers **Get Node.js**.
+A Blender file (.blend), a SketchUp file (.skp), or a model exported as
+.glb, .fbx, .obj or .dae.
 
-### Install the add-on
+### Drop it in
 
-[slot: Blender's Add-ons list with the VEML add-on ticked]
-1. In Blender: **Edit → Preferences → Add-ons**.
-2. Open the menu at the top right and choose **Install from Disk…**, then
-   pick the file you downloaded.
-3. Tick **VEML Import/Export** to turn it on.
+*(Picture: WebVerse's "Upload Any 3D Model and Walk Into It" panel,
+`webverse-drop-panel.webp`.)*
+Go to webverse.fivesqd.com and drop the file on the page, or choose
+**From your computer**. It opens in the tab and stays on your device
+until you press **Get a link**. A Blender file is converted in a small
+window of its own first; when it says it is ready, press **Open it**.
 
-Already had an older version? Remove it first, then install this one.
+### Make it look right
 
-### Sign in once
+*(Picture: the card after a model opens, Make it a place,
+`webverse-make-it-a-place.webp`.)*
+Under **Sky and light**, choose **As made**, **Daylight** or **My own
+sky**. Walk to where visitors should arrive and press **Start here**. To
+link another world, paste its address under **Doors** and press **Add a
+door**.
 
-[slot: the add-on's Sign In button, and the browser tab it opens]
-In the add-on's preferences, press **Sign In**. Your browser opens
-WorldHub; sign in with Google, GitHub, or a link we email you, and Blender
-picks it up on its own. You stay signed in; there is a **Sign Out** beside
-it.
+### Get a link
 
-### Publish
-
-[slot: the Save as My World box with Save and Publish, cropped at 2x]
-Save your .blend file, then open the **Scene** tab of the Properties
-editor and find the **VEML World** panel. In its **Save as My World** box,
-press **Save and Publish**. The first time takes a little longer. When it
-is done, your world opens in the browser. If you are not signed in, the
-box offers **Sign In** right there.
-
-Where do people start? Select a camera, open its **Object** tab, and tick
-**VEML Entry Point** in the **VEML Entity** panel. Otherwise they start at
-the scene's camera.
+[slot, for the founder: the Get a link page on WorldHub, with the world's
+Name, Only People I Allow, and Post it and get the link; it needs a
+signed-in session]
+Press **Get a link** and sign in. Give the world a name and press **Post
+it and get the link**. You're back in your world, and it has an address
+anyone can open.
 
 ### Who may enter
 
-[slot: the Only People I Allow tick, with the Allowed Viewers field it
-reveals]
-Leave **Only People I Allow** unticked and anyone with the link gets in.
-Tick it, and visitors are asked to sign in; the people on your **Allowed
-Viewers** list get in, nobody else. Visitors who are signed in appear
-under their own names.
+Tick **Only People I Allow** and visitors are asked to sign in; only the
+people you allow get in. Left unticked, anyone can find it and walk in.
 
 ### Share
 
-*(Picture: the loft open in a Chrome guest window with its address in the
-address bar, captured from the window itself on 2026-11-13 and cropped to
-the tab and address bar.)*
-The address your world opened at is the one to share, for example
-`https://worlds.worldhub.me/w/…`. Anyone can open it in a browser; nothing
-to install. Press Save and Publish again and the same address shows the
-new version.
+*(Picture: a published world in a Chrome tab with its address showing,
+`loft-browser-tab.webp`.)*
+The address your world opens at is the one to share, for example
+`https://worlds.worldhub.me/w/…`. Anyone can open it in a browser;
+nothing to install.
 
 ### Walking around
 
@@ -124,11 +104,70 @@ Your world is a web page.
   world), **Download this world** hands you its files as one zip, and
   **Make your own** brings people here. Or add `/index.veml` to the
   address yourself.
-- **Link it to another world.** Select an object in Blender, open its VEML
-  Entity panel, and put another world's address in the **Link** field. In
-  your world it lights up when you look at it, and a click takes you
-  through. That is how one world becomes part of many. *(True since
-  2026-11-15, v4-monorepo #873 deployed; before that the copy said only
-  "shows where it leads".)*
-- **Change it.** Change the scene in Blender and press Save and Publish
-  again; the same address shows the new version.
+- **Link it to another world.** A door lights up when you look at it, and
+  a click takes you through. That is how one world becomes part of many.
+
+## From Blender, with the add-on
+
+Publishing from inside Blender: install the add-on, sign in once, press
+**Save and Publish**. Publish again and the same link shows the new
+version.
+
+[Get the add-on]({ADDON_URL})
+
+The Blender guide as it stood before 2026-12-11, step for step (button
+names checked against the add-on's source and the shipped zip on
+2026-11-11):
+
+#### What you need
+
+- Blender 4.5 or newer, free from blender.org.
+- The add-on: [download]({ADDON_URL}). It uses Node.js to build your world;
+  if Node.js is not installed, the panel offers **Get Node.js**.
+
+#### Install the add-on
+
+[slot: Blender's Add-ons list with the VEML add-on ticked]
+1. In Blender: **Edit → Preferences → Add-ons**.
+2. Open the menu at the top right and choose **Install from Disk…**, then
+   pick the file you downloaded.
+3. Tick **VEML Import/Export** to turn it on.
+
+Already had an older version? Remove it first, then install this one.
+
+#### Sign in once
+
+[slot: the add-on's Sign In button, and the browser tab it opens]
+In the add-on's preferences, press **Sign In**. Your browser opens
+WorldHub; sign in with Google, GitHub, or a link we email you, and Blender
+picks it up on its own. You stay signed in; there is a **Sign Out** beside
+it.
+
+#### Publish
+
+[slot: the Save as My World box with Save and Publish, cropped at 2x]
+Save your .blend file, then open the **Scene** tab of the Properties
+editor and find the **VEML World** panel. In its **Save as My World** box,
+press **Save and Publish**. The first time takes a little longer. When it
+is done, your world opens in the browser. If you are not signed in, the
+box offers **Sign In** right there.
+
+Where do people start? Select a camera, open its **Object** tab, and tick
+**VEML Entry Point** in the **VEML Entity** panel. Otherwise they start at
+the scene's camera.
+
+#### Who may enter
+
+[slot: the Only People I Allow tick, with the Allowed Viewers field it
+reveals]
+Leave **Only People I Allow** unticked and anyone with the link gets in.
+Tick it, and visitors are asked to sign in; the people on your **Allowed
+Viewers** list get in, nobody else. Visitors who are signed in appear
+under their own names.
+
+#### Link it to another world
+
+*(Picture: the Link field, `blender-link-field.webp`.)*
+Select an object in Blender, open its VEML Entity panel, and put another
+world's address in the **Link** field. Change the scene and press Save
+and Publish again; the same address shows the new version.

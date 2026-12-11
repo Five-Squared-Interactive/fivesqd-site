@@ -53,8 +53,9 @@ requests: info@fivesquaredinteractive.com.
   hosted on the company's WorldHub service or on any web host. The format
   (VEML) and the page that opens worlds (WebVerse) are open source under
   MIT.
-- **Pictures.** Five links to the site's own full-size pictures: the loft
-  opened in a browser, the loft in a browser tab with the address bar, two
+- **Pictures.** Seven links to the site's own full-size pictures, the city
+  first (since 2026-12-11): the city opened in WebVerse in a browser, the
+  city on a phone, the loft opened in a browser, the loft in a browser tab with the address bar, two
   visitors in the loft with a name over one's head, the loft on a phone, the loft's
   front door (a door to another world). Logos: the Five Squared mark, the WebVerse mark and wordmark,
   the VEML mark, by email on request (the founder, 2026-11-13: no zip yet,

@@ -130,9 +130,36 @@ until a spec, repo or protocol document is public (founder to confirm).
 
 ## Facts to confirm at deploy
 
+- Drop-in publishing, read from the live webverse.fivesqd.com on
+  2026-12-11. **From your computer** opens a panel headed "Upload Any 3D
+  Model and Walk Into It"; a file can also be dropped anywhere on the
+  page. It takes .blend, .skp, .glb, .fbx, .obj and .dae; a .glb, .fbx,
+  .obj, .dae and .blend each opened that day (a .blend is converted in a
+  window of its own first, then **Open it**); .skp was not tried. A
+  picture on its own is refused. The model opens in the tab and stays on
+  the device until **Get a link**. The card after a drop offers **As
+  made**, **Daylight**, **My own sky**, **Ground to stand on**, **Start
+  here**, **Reset**, the Doors fields with **Add a door**, **Name**,
+  **Only People I Allow**, **Get a link** and **Put it on your own site
+  instead**.
+- **Get a link** goes to WorldHub's page (worlds.worldhub.me/handoff),
+  which needs WorldHub sign-in and shows "Signed in as …", a **Name**
+  field, **Only People I Allow**, **Post it and get the link** and **Go
+  back without posting**. After posting, the visitor is back in their
+  world and it has a link. Unticked, "anyone can find it and walk in".
+  Each Get a link posts a new world; "publish again, same link" is true
+  of Save and Publish in Blender only.
+- WebVerse starts at home base, whose doors open into the city, the
+  games room and Bring your own; its Worlds panel lists the same three.
+  The city: https://worlds.worldhub.me/w/w_qxjHoD9q4FqE/ (the home page
+  links it as `CITY_URL`, through WebVerse); the games room:
+  https://worlds.worldhub.me/w/w_Cp62qBnTbkjo/.
+- A world at any address opens at
+  `https://webverse.fivesqd.com/#world-url=<its index.veml, URL-encoded>`.
+
 - `{DEMO_WORLD_URL}`: a world published without sign-in, that stays up,
   and worth looking at. The demo-worlds living room on GitHub Pages opens
-  through the client address (`CLIENT_URL`), but its textures are missing,
+  through WebVerse's address (`CLIENT_URL`, https://webverse.fivesqd.com/), but its textures are missing,
   so it is not the first thing a visitor should see.
 - The directory at www.worldhub.me lists worlds at any address
   (v4-monorepo #662), live from S3 since 2026-11-02; the sign-in site

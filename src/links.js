@@ -11,11 +11,25 @@
 // old loft.
 export const DEMO_WORLD_URL = 'https://worlds.worldhub.me/w/w_K1GfSfHUdMIv';
 
-// The public client address: the publish host serves the client's own page
-// at /webverse/, and a world served from anywhere opens as
+// WebVerse's public address: a world served from anywhere opens as
 // `${CLIENT_URL}#world-url=<its index.veml, URL-encoded>` (checked in real
-// Chrome, 2026-10-22, with a world on GitHub Pages).
-export const CLIENT_URL = 'https://worlds.worldhub.me/webverse/index.html';
+// Chrome, 2026-12-11, with a world on GitHub Pages).
+export const CLIENT_URL = 'https://webverse.fivesqd.com/';
+
+// The city, a sample world WebVerse lists, opened in WebVerse from its
+// address the way any world at any address opens.
+export const CITY_WORLD = 'https://worlds.worldhub.me/w/w_qxjHoD9q4FqE/index.veml';
+export const CITY_URL = `${CLIENT_URL}#world-url=${encodeURIComponent(CITY_WORLD)}`;
+
+// The home and first-world recording: home base, From your computer, the
+// games room's model handed to WebVerse, its card over the inside of the
+// room with Start here pressed, a short walk on the room's floor, then the
+// games room's own link opening at phone size. Captured headless from the live
+// sites on 2026-12-11. The poster is its first frame.
+export const DROP_HERO_POSTER = '/images/hero-poster-2026-12-11.webp';
+export const DROP_HERO_VIDEO = '/video/hero-2026-12-11';
+export const DROP_HERO_LABEL =
+  "WebVerse's home base; From your computer; inside a room's model opened in the tab, its card with Start here, and a short walk; then the games room opening from its link on a phone";
 
 // The add-on is downloaded from its GitHub repository's releases (founder,
 // 2026-11-11: never from the sign-in site). The "latest" link always hands

@@ -80,6 +80,8 @@ const About = () => {
             <div className="card">
               <h3>Pictures</h3>
               <ul className="live-list">
+                <li><a href="/images/city-laptop.webp" target="_blank" rel="noopener noreferrer">The city, opened in WebVerse in a browser</a> (1600 by 900)</li>
+                <li><a href="/images/city-phone.webp" target="_blank" rel="noopener noreferrer">The city on a phone</a> (780 by 1688)</li>
                 <li><a href="/images/world-loft-room.webp" target="_blank" rel="noopener noreferrer">The loft, opened in a browser</a> (1600 by 780)</li>
                 <li><a href="/images/loft-browser-tab.webp" target="_blank" rel="noopener noreferrer">The loft in a browser tab, address bar showing</a> (1400 by 1165)</li>
                 <li><a href="/images/loft-two-visitors.webp" target="_blank" rel="noopener noreferrer">Two visitors in the loft, a name over one's head</a> (1600 by 780)</li>

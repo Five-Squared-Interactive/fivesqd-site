@@ -17,7 +17,7 @@
 
 const DEFAULT_TITLE = 'Five Squared Interactive';
 const DEFAULT_DESCRIPTION =
-  'Easy 3D. Instant. Shared. On any device. Make a place, send the link, and people walk around in it with you, on a phone or laptop. Free and open source.';
+  'Easy 3D. Instant. Shared. On any device. Drop a model into WebVerse, get a link, and people walk around in it with you, on a phone or laptop. Free and open source.';
 
 /** Content routes: prerendered to `<path>/index.html` with this metadata. */
 export const ROUTES = [
@@ -35,12 +35,12 @@ export const ROUTES = [
   {
     path: '/products/worldhub',
     title: 'WorldHub - Five Squared Interactive',
-    description: 'WorldHub hosts the worlds you publish from Blender and signs you in. A convenience the design never requires: a world can live at any address.',
+    description: 'WorldHub hosts the worlds you publish from WebVerse or Blender, signs you in, and lists worlds. A convenience the design never requires: a world can live at any address.',
   },
   {
     path: '/first-world',
-    title: 'Make a world from Blender - Five Squared Interactive',
-    description: 'Your Blender scene, as a link friends can walk into. Install the add-on, press Save and Publish, send the link; anyone walks around inside, together, on a phone or a laptop.',
+    title: 'Make a world - Five Squared Interactive',
+    description: 'Your model, as a link friends can walk into. Drop it into WebVerse, press Get a link, send the link; anyone walks around inside, together, on a phone or a laptop.',
   },
   {
     path: '/technology',
