@@ -29,10 +29,12 @@ WebVerse opens 3D worlds in your browser, on any device. Nothing to install. Fre
 *(Recording, muted and looping, `public/video/hero-2026-12-11.webm` with
 an mp4 beside it, poster `hero-poster-2026-12-11.webp` (its first frame):
 WebVerse's home base; From your computer; the games room's model
-(`room.glb`) handed to the page, its card, and a walk into the room as it
-was made; then the games room's own link opening at phone size. Captured
-headless from the live sites on 2026-12-11 and cut where the page was
-loading. Nothing was signed in or posted.)*
+(`room.glb`) handed to the page; the card over the inside of the room,
+lit As made, with Start here pressed; a short walk on the room's floor;
+then the games room's own link opening at phone size. Captured headless
+from the live sites on 2026-12-11 and cut to frames inside the room:
+the walk in from where the model first opens, and the page loading, are
+left out. Nothing was signed in or posted.)*
 
 ## Share the worlds you already have.
 
@@ -65,8 +67,8 @@ world's name and the link it made. It needs a signed-in session. Was:
 ## Private when you want.
 
 Only the people you allow get in.
-*(Picture: WebVerse's card for a model just opened, with Only People I
-Allow ticked, `webverse-only-people-i-allow.webp`. The line uses the card's
+*(Picture: WebVerse's card over the inside of a model just opened, with
+Only People I Allow ticked, `webverse-only-people-i-allow.webp`. The line uses the card's
 own word, "allow". Was: the same tick in Blender.)*
 
 ## Worlds lead to worlds.

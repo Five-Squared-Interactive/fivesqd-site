@@ -22,13 +22,14 @@ export const CITY_WORLD = 'https://worlds.worldhub.me/w/w_qxjHoD9q4FqE/index.vem
 export const CITY_URL = `${CLIENT_URL}#world-url=${encodeURIComponent(CITY_WORLD)}`;
 
 // The home and first-world recording: home base, From your computer, the
-// games room's model handed to WebVerse and walked into, then the games
-// room's own link opening at phone size. Captured headless from the live
+// games room's model handed to WebVerse, its card over the inside of the
+// room with Start here pressed, a short walk on the room's floor, then the
+// games room's own link opening at phone size. Captured headless from the live
 // sites on 2026-12-11. The poster is its first frame.
 export const DROP_HERO_POSTER = '/images/hero-poster-2026-12-11.webp';
 export const DROP_HERO_VIDEO = '/video/hero-2026-12-11';
 export const DROP_HERO_LABEL =
-  "WebVerse's home base; From your computer; a room's model opening in the tab and walked into; then the games room opening from its link on a phone";
+  "WebVerse's home base; From your computer; inside a room's model opened in the tab, its card with Start here, and a short walk; then the games room opening from its link on a phone";
 
 // The add-on is downloaded from its GitHub repository's releases (founder,
 // 2026-11-11: never from the sign-in site). The "latest" link always hands
