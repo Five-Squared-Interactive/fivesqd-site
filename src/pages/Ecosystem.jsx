@@ -56,7 +56,7 @@ const COMPONENTS = [
 
 const LAYERS = [
   { number: '5', name: 'Publishing', desc: 'Host and distribute worlds: your own address, or WorldHub', to: '/products/worldhub' },
-  { number: '4', name: 'Tooling & APIs', desc: 'The Blender add-on, WorldOS plugins, the World API', to: '/technology#worldkit' },
+  { number: '4', name: 'Tooling & APIs', desc: 'Dropping a model into WebVerse, the Blender add-on, WorldOS plugins, the World API', to: '/technology#worldkit' },
   { number: '3', name: 'Networking', desc: 'Real-time sync, presence, people together in a world', to: '/technology#worldsync' },
   { number: '2', name: 'World Definition', desc: 'VEML markup, JavaScript scripting, glTF assets', to: '/technology#veml' },
   { number: '1', name: 'Scene Viewer', desc: 'World browsers: render and interact with worlds', to: '/technology#client' },

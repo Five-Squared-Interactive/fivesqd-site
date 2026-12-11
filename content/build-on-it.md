@@ -47,7 +47,8 @@ The ecosystem is a five-layer stack. You can plug in at any level, or
 across all of them.
 
 5. Publishing: host and distribute worlds: your own address, or WorldHub.
-4. Tooling & APIs: the Blender add-on, WorldOS plugins, the World API.
+4. Tooling & APIs: dropping a model into WebVerse, the Blender add-on,
+   WorldOS plugins, the World API.
 3. Networking: real-time sync, presence, people together in a world.
 2. World Definition: VEML markup, JavaScript scripting, glTF assets.
 1. Scene Viewer: world browsers: render and interact with worlds.

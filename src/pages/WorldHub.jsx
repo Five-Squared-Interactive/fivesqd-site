@@ -1,5 +1,6 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
+import { WORLDHUB_URL } from '../links';
 
 // The words are content/worldhub.md; keep the two in step.
 const WorldHub = () => {
@@ -24,17 +25,24 @@ const WorldHub = () => {
             <div className="card">
               <h3>Hosts your published worlds</h3>
               <p>
-                Press Save and Publish in Blender and the world is served at{' '}
-                <code>worlds.worldhub.me/w/…</code>, with nothing for you to set up. Publish again
+                Press Get a link in WebVerse, or Save and Publish in Blender, and the world is served at{' '}
+                <code>worlds.worldhub.me/w/…</code>, with nothing for you to set up. Publish again from Blender
                 and the same link shows the new version.
               </p>
             </div>
             <div className="card">
               <h3>Signs you in</h3>
               <p>
-                WorldHub ID is the sign-in the add-on and the sites use: Google, GitHub, or a link we
-                email you. A world you publish can be open to everyone or only to the people you
-                allow; visitors who are signed in appear in a world under their own names.
+                WorldHub ID is the sign-in WebVerse, the add-on and the sites use: Google, GitHub, or a link we
+                email you. A world you publish can be open to everyone or only to the people you allow.
+              </p>
+            </div>
+            <div className="card">
+              <h3>Lists worlds</h3>
+              <p>
+                The directory at{' '}
+                <a href={WORLDHUB_URL} target="_blank" rel="noopener noreferrer">worldhub.me</a> shows worlds
+                people have published, at any address.
               </p>
             </div>
           </div>
@@ -50,7 +58,7 @@ const WorldHub = () => {
             not the only one.
           </p>
           <h2 style={{ marginTop: '2.5rem' }}>Cost</h2>
-          <p>Publishing from Blender and visiting are free.</p>
+          <p>Publishing and visiting are free.</p>
           <div style={{ marginTop: '1.5rem' }}>
             <Link to="/first-world" className="btn btn-primary">Publish your first world</Link>
           </div>

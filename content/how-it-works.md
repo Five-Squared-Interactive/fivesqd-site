@@ -49,13 +49,22 @@ visit; the files are served like any page, and any host can serve them.)*
 
 ## The page that opens it
 
-**WebVerse** is a web page that loads a 3D engine and opens the world at
-the address in its link. The browser supplies the rest: the back button,
-history, bookmarks, the address bar. It runs on a phone, a laptop and a
-headset's browser, and it is what a published world's link opens. Under
-it is **StraightFour**, the engine: rendering, loading, physics, and a
-sandbox that keeps a world's scripts away from your device and your data.
-You meet the engine only if you build a page of your own.
+**WebVerse** is a web page that opens 3D worlds, at webverse.fivesqd.com.
+It starts at home base, with doors into sample worlds, and opens any
+world whose address you give it. Drop a model on it and you're standing
+in that too. The browser supplies the rest: the back button, history,
+bookmarks, the address bar. It runs on a phone, a laptop and a headset's
+browser.
+
+Under it is **StraightFour**, the engine: rendering, loading, physics,
+and a sandbox that keeps a world's scripts away from your device and
+your data.
+
+*(Picture: WebVerse on home base with its Worlds panel open, listing the
+city, the games room and Bring your own, `webverse-home-base-worlds.webp`,
+captured from the live page on 2026-12-11. Was, until 2026-12-11: "a web
+page that loads a 3D engine and opens the world at the address in its
+link", and "You meet the engine only if you build a page of your own".)*
 
 ## Being there together
 
@@ -82,13 +91,13 @@ first rewrite was "too wordy".)*
 
 ## Making worlds with the tools you already use
 
-Keep your editor and the worlds you have. **WorldKit** is the set of
-exporters that turn a scene into a world from the tool you already work
-in. The first is the Blender add-on; models from other tools come in
-through Blender. Published worlds are hosted on **WorldHub**, our one
-service, which also signs you in and lets you choose who may enter.
-[About WorldHub](/products/worldhub) *(Founder, 2026-11-12: the first
-rewrite was "too wordy".)*
+Keep your editor and the worlds you have. Drop a Blender or SketchUp
+file, or a model exported from anything else, into WebVerse and press Get
+a link. Or publish from inside Blender with **WorldKit**, the add-on.
+Published worlds are hosted on **WorldHub**, our one service, which also
+signs you in and lets you choose who may enter.
+[About WorldHub](/products/worldhub) *(Was, until 2026-12-11: Blender
+first, and models from other tools come in through Blender.)*
 
 ## What it is made of
 

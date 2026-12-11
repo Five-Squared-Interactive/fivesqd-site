@@ -2186,3 +2186,7 @@ pre.code-example {
 .walkin { aspect-ratio: 1600 / 780; }
 /* An address in running text breaks where it must on a narrow phone, rather than pushing the page sideways. */
 :not(pre) > code { overflow-wrap: anywhere; }
+/* A laptop picture with a phone picture standing in front of its corner: one world, two screens. */
+.device-pair { position: relative; display: block; padding: 0 0 2rem; }
+.device-pair .device-laptop { width: 88%; }
+.device-pair .device-phone { position: absolute; right: 0; bottom: 0; width: 22%; border: 3px solid #1f1d1a; border-radius: 14px; }
