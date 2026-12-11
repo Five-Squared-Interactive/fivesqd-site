@@ -28,7 +28,7 @@ const K = ({ children }) => <kbd style={kbd}>{children}</kbd>;
 const Step = ({ title, shot, shotLabel, children }) => (
   <div className="card step-card" style={{ marginBottom: '1.5rem', textAlign: 'left' }}>
     <h3 style={{ marginTop: 0, fontSize: '1.5rem' }}>{title}</h3>
-    {shot ? <img className={shot.portrait ? 'step-shot step-shot-portrait' : 'step-shot'} src={shot.src} alt={shot.alt} loading="lazy" /> : shotLabel ? <Slot label={shotLabel} className="step-slot" /> : null}
+    {shot ? <picture>{shot.phone && <source media="(max-width: 600px)" srcSet={shot.phone} />}<img className={shot.portrait ? 'step-shot step-shot-portrait' : 'step-shot'} src={shot.src} alt={shot.alt} loading="lazy" /></picture> : shotLabel ? <Slot label={shotLabel} className="step-slot" /> : null}
     {children}
   </div>
 );
@@ -93,7 +93,7 @@ const FirstWorld = () => {
             <p>A Blender file (.blend), a SketchUp file (.skp), or a model exported as .glb, .fbx, .obj or .dae.</p>
           </Step>
 
-          <Step title="Drop it in" shot={{ src: '/images/webverse-drop-panel.webp', alt: "WebVerse's Upload Any 3D Model and Walk Into It panel: Drop a File Here or Select" }}>
+          <Step title="Drop it in" shot={{ src: '/images/webverse-drop-panel.webp', phone: '/images/webverse-drop-panel-phone.webp', alt: "WebVerse's Upload Any 3D Model and Walk Into It panel: Drop a File Here or Select" }}>
             <p>
               Go to <a href={CLIENT_URL} target="_blank" rel="noopener noreferrer">webverse.fivesqd.com</a> and drop the
               file on the page, or choose <strong>From your computer</strong>. It opens in the tab and stays on your

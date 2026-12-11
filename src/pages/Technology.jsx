@@ -90,7 +90,7 @@ const Technology = () => {
             Under it is <strong>StraightFour</strong>, the engine: rendering, loading, physics, and a sandbox that
             keeps a world’s scripts away from your device and your data.
           </p>
-          <img className="step-shot" src="/images/webverse-home-base-worlds.webp" alt="WebVerse on home base with its Worlds panel open: the city, the games room and Bring your own; the address bar below" width="1600" height="900" loading="lazy" />
+          <picture><source media="(max-width: 600px)" srcSet="/images/webverse-home-base-worlds-phone.webp" /><img className="step-shot" src="/images/webverse-home-base-worlds.webp" alt="WebVerse on home base with its Worlds panel open: the city, the games room and Bring your own; the address bar below" width="1600" height="900" loading="lazy" /></picture>
         </div>
       </section>
 

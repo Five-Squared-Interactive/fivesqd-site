@@ -25,7 +25,7 @@ Three ways in. Pick the one that fits where you are.
   Build a world and share it with a link. Start from a scene in Blender and
   press Save and Publish, or write the world yourself: define it in VEML,
   script it in JavaScript, and put the folder at any web address. No server
-  to run. Links: Make a world from Blender (/first-world) · Find worlds on
+  to run. Links: Make a world (/first-world) · Find worlds on
   WorldHub (worldhub.me) · Learn VEML (/technology#veml).
 - **Integrate What You've Built.** For developers who already have games,
   simulations, or tools. Bring your existing work into the ecosystem. Load

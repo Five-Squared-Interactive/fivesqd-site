@@ -56,7 +56,7 @@ const Home = () => {
         light
         flip
         title="Share the worlds you already have."
-        figure={<img className="feature-photo" src="/images/webverse-drop-panel.webp" alt="WebVerse's Upload Any 3D Model and Walk Into It panel over home base: drop a file or select one; Blender, SketchUp, .glb, .fbx, .obj or .dae" width="1600" height="900" loading="lazy" />}
+        figure={<picture><source media="(max-width: 600px)" srcSet="/images/webverse-drop-panel-phone.webp" /><img className="feature-photo" src="/images/webverse-drop-panel.webp" alt="WebVerse's Upload Any 3D Model and Walk Into It panel over home base: drop a file or select one; Blender, SketchUp, .glb, .fbx, .obj or .dae" width="1600" height="900" loading="lazy" /></picture>}
       >
         Drop in a Blender or SketchUp file, or any model you’ve exported. It comes in as it is.
       </Feature>
@@ -87,7 +87,7 @@ const Home = () => {
       <Feature
         id="private"
         title="Private when you want."
-        figure={<img className="feature-photo" src="/images/webverse-only-people-i-allow.webp" alt="WebVerse's card for a model just opened: the Name field, Only People I Allow ticked, and the Get a link button" width="1600" height="900" loading="lazy" />}
+        figure={<picture><source media="(max-width: 600px)" srcSet="/images/webverse-only-people-i-allow-phone.webp" /><img className="feature-photo" src="/images/webverse-only-people-i-allow.webp" alt="WebVerse's card for a model just opened: the Name field, Only People I Allow ticked, and the Get a link button" width="1600" height="900" loading="lazy" /></picture>}
       >
         Only the people you allow get in.
       </Feature>

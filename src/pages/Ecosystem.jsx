@@ -14,7 +14,7 @@ const PATHS = [
     description:
       'Build a world and share it with a link. Start from a scene in Blender and press Save and Publish, or write the world yourself: define it in VEML, script it in JavaScript, and put the folder at any web address. No server to run.',
     actions: [
-      { label: 'Make a world from Blender', to: '/first-world' },
+      { label: 'Make a world', to: '/first-world' },
       { label: 'Find worlds on WorldHub', href: WORLDHUB_URL, external: true },
       { label: 'Learn VEML', to: '/technology#veml' },
     ],
@@ -100,7 +100,7 @@ const Ecosystem = () => {
                   {path.audience}
                 </p>
                 <p>{path.description}</p>
-                <div style={{ display: 'flex', flexDirection: 'column', gap: '0.5rem', marginTop: 'auto' }}>
+                <div className="path-actions" style={{ display: 'flex', flexDirection: 'column', gap: '0.5rem', marginTop: 'auto' }}>
                   {path.actions.map((action) =>
                     action.external ? (
                       <a key={action.label} href={action.href} target="_blank" rel="noopener noreferrer" style={{ fontWeight: 600 }}>
