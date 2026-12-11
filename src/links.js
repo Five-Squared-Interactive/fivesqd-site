@@ -11,11 +11,10 @@
 // old loft.
 export const DEMO_WORLD_URL = 'https://worlds.worldhub.me/w/w_K1GfSfHUdMIv';
 
-// The public client address: the publish host serves the client's own page
-// at /webverse/, and a world served from anywhere opens as
+// WebVerse's public address: a world served from anywhere opens as
 // `${CLIENT_URL}#world-url=<its index.veml, URL-encoded>` (checked in real
-// Chrome, 2026-10-22, with a world on GitHub Pages).
-export const CLIENT_URL = 'https://worlds.worldhub.me/webverse/index.html';
+// Chrome, 2026-12-11, with a world on GitHub Pages).
+export const CLIENT_URL = 'https://webverse.fivesqd.com/';
 
 // The add-on is downloaded from its GitHub repository's releases (founder,
 // 2026-11-11: never from the sign-in site). The "latest" link always hands

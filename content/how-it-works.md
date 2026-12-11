@@ -110,7 +110,7 @@ Because a world is files, it can live anywhere a web page can: your own
 domain, GitHub Pages, a bucket. Put the folder there and open it with
 WebVerse pointed at it:
 
-`https://worlds.worldhub.me/webverse/index.html#world-url=` followed by
+`https://webverse.fivesqd.com/#world-url=` followed by
 your world's `index.veml` address, URL-encoded. Your host serves the
 world, the page's host serves the page, and the two never need to be the
 same. *(The cross-origin header a host must send is a fact for the

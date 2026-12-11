@@ -132,7 +132,7 @@ until a spec, repo or protocol document is public (founder to confirm).
 
 - `{DEMO_WORLD_URL}`: a world published without sign-in, that stays up,
   and worth looking at. The demo-worlds living room on GitHub Pages opens
-  through the client address (`CLIENT_URL`), but its textures are missing,
+  through WebVerse's address (`CLIENT_URL`, https://webverse.fivesqd.com/), but its textures are missing,
   so it is not the first thing a visitor should see.
 - The directory at www.worldhub.me lists worlds at any address
   (v4-monorepo #662), live from S3 since 2026-11-02; the sign-in site
