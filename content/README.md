@@ -129,3 +129,44 @@ services. Re-check them before changing a page; they change.
   CORS rule). Kept for the developer guide.
 - The e-mail is `info@fivesquaredinteractive.com`.
 - The social preview is `og-world-is-a-page.png`.
+- Drop-in publishing, read from the live webverse.fivesqd.com on
+  2026-12-11. **From your computer** opens a panel headed "Upload Any 3D
+  Model and Walk Into It"; a file can also be dropped anywhere on the
+  page. It takes .blend, .skp, .glb, .fbx, .obj and .dae; a .glb, .fbx,
+  .obj, .dae and .blend each opened that day (a .blend is converted in a
+  window of its own first, then **Open it**); .skp was not tried. A
+  picture on its own is refused. The model opens in the tab and stays on
+  the device until **Get a link**. The card after a drop offers **As
+  made**, **Daylight**, **My own sky**, **Ground to stand on**, **Start
+  here**, **Reset**, the Doors fields with **Add a door**, **Name**,
+  **Only People I Allow**, **Get a link** and **Put it on your own site
+  instead**.
+- **Get a link** goes to WorldHub's page (worlds.worldhub.me/handoff),
+  which needs WorldHub sign-in and shows "Signed in as …", a **Name**
+  field, **Only People I Allow**, **Post it and get the link** and **Go
+  back without posting**. After posting, the visitor is back in their
+  world and it has a link. Unticked, "anyone can find it and walk in".
+  Each Get a link posts a new world; "publish again, same link" is true
+  of Save and Publish in Blender only.
+- WebVerse starts at home base, whose doors open into the city, the
+  games room and Bring your own; its Worlds panel lists the same three.
+  The city: https://worlds.worldhub.me/w/w_qxjHoD9q4FqE/ (the home page
+  links it as `CITY_URL`, through WebVerse); the games room:
+  https://worlds.worldhub.me/w/w_Cp62qBnTbkjo/.
+- A world at any address opens at
+  `https://webverse.fivesqd.com/#world-url=<its index.veml, URL-encoded>`.
+- Add-on 3.0.0 (released 2026-12-22; checked the same day in the released
+  zip and in Blender): it installs from **Edit → Preferences → Get
+  Extensions → Install from Disk…**, needs nothing else installed, and is
+  listed as **VEML Import/Export**. In the **Save as My World** box,
+  **Publish To** starts empty and the button reads **Save as My World**: it
+  writes the world to a folder for any web host. **Publish to WorldHub**
+  fills the address; the button then reads **Save and Publish**, and
+  **Sign In (Opens Browser)** is in the same box (**Sign Out** is in the
+  add-on's preferences). While it saves, Blender stays usable, the status
+  bar shows progress and Esc cancels. With Blender's **Allow Online
+  Access** off, publishing is unavailable and the box says so. The release
+  page also carries a build with no addresses in it. An older version is
+  listed under Add-ons as veml_exporter and is removed first. Where an
+  entry above about the add-on differs from this one, this one holds.
+

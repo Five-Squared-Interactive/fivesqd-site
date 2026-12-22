@@ -70,8 +70,8 @@ for (const route of ROUTES) {
       throw new Error(`suspiciously small render (${appHtml.length} chars)`);
     }
     let html = withMeta(template, { ...route, url });
-    slotCount += (html.match(/data-slot/g) || []).length;
     html = html.replace('<div id="root"></div>', `<div id="root">${appHtml}</div>`);
+    slotCount += (html.match(/data-slot/g) || []).length;
     const out = outPathFor(route.path);
     mkdirSync(dirname(out), { recursive: true });
     writeFileSync(out, html, 'utf8');

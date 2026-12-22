@@ -14,7 +14,7 @@ const PATHS = [
     description:
       'Build a world and share it with a link. Start from a scene in Blender and press Save and Publish, or write the world yourself: define it in VEML, script it in JavaScript, and put the folder at any web address. No server to run.',
     actions: [
-      { label: 'Make a world from Blender', to: '/first-world' },
+      { label: 'Make a world', to: '/first-world' },
       { label: 'Find worlds on WorldHub', href: WORLDHUB_URL, external: true },
       { label: 'Learn VEML', to: '/technology#veml' },
     ],
@@ -56,7 +56,7 @@ const COMPONENTS = [
 
 const LAYERS = [
   { number: '5', name: 'Publishing', desc: 'Host and distribute worlds: your own address, or WorldHub', to: '/products/worldhub' },
-  { number: '4', name: 'Tooling & APIs', desc: 'The Blender add-on, WorldOS plugins, the World API', to: '/technology#worldkit' },
+  { number: '4', name: 'Tooling & APIs', desc: 'Dropping a model into WebVerse, the Blender add-on, WorldOS plugins, the World API', to: '/technology#worldkit' },
   { number: '3', name: 'Networking', desc: 'Real-time sync, presence, people together in a world', to: '/technology#worldsync' },
   { number: '2', name: 'World Definition', desc: 'VEML markup, JavaScript scripting, glTF assets', to: '/technology#veml' },
   { number: '1', name: 'Scene Viewer', desc: 'World browsers: render and interact with worlds', to: '/technology#client' },
@@ -100,7 +100,7 @@ const Ecosystem = () => {
                   {path.audience}
                 </p>
                 <p>{path.description}</p>
-                <div style={{ display: 'flex', flexDirection: 'column', gap: '0.5rem', marginTop: 'auto' }}>
+                <div className="path-actions" style={{ display: 'flex', flexDirection: 'column', gap: '0.5rem', marginTop: 'auto' }}>
                   {path.actions.map((action) =>
                     action.external ? (
                       <a key={action.label} href={action.href} target="_blank" rel="noopener noreferrer" style={{ fontWeight: 600 }}>

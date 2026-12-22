@@ -30,7 +30,7 @@ const Footer = React.memo(() => {
             <h3>Make</h3>
             <div className="footer-columns">
               <div className="footer-column">
-                <Link to="/first-world">Make a world from Blender</Link>
+                <Link to="/first-world">Make a world</Link>
                 <Link to="/private-link">A private link for a client</Link>
                 <Link to="/doors">A world your friends meet in</Link>
               </div>

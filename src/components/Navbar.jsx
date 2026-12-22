@@ -7,9 +7,9 @@ import { WHITE_PAPER } from '../links';
 // Make a world, to the guide. The download lives on the guide, not here.
 const TECH_MENU = [
   { name: 'How it works', desc: 'A world is files at a web address', to: '/technology' },
-  { icon: '/images/icon-webverse.png', name: 'WebVerse', desc: 'The page that opens a world', to: '/technology#client' },
+  { icon: '/images/icon-webverse.png', name: 'WebVerse', desc: 'Opens a world; drop a model on it', to: '/technology#client' },
   { icon: '/images/icon-worldhub.png', name: 'WorldHub', desc: 'Hosting and sign-in, our service', to: '/products/worldhub' },
-  { icon: '/images/icon-worldkit.png', name: 'The Blender add-on', desc: 'Publish a scene in one press', to: '/first-world' },
+  { icon: '/images/icon-worldkit.png', name: 'The Blender add-on', desc: 'Publish from inside Blender', to: '/first-world#blender' },
   { name: 'What it is made of', desc: 'VEML, StraightFour, WorldSync, WorldOS', to: '/technology#stack' },
   { name: 'Your own address', desc: 'Host a world anywhere; build on the pieces', to: '/technology#own-address' },
   { name: 'White paper', desc: 'The long form, version 2.0 (2026)', href: WHITE_PAPER, external: true },

@@ -80,13 +80,17 @@ const Technology = () => {
         <div className="container" style={{ maxWidth: '760px' }}>
           <h2>The page that opens it</h2>
           <p>
-            <strong>WebVerse</strong> is a web page that loads a 3D engine and opens the world at the
-            address in its link. The browser supplies the rest: the back button, history, bookmarks,
-            the address bar. It runs on a phone, a laptop and a headset's browser, and it is what a
-            published world's link opens. Under it is <strong>StraightFour</strong>, the engine:
-            rendering, loading, physics, and a sandbox that keeps a world's scripts away from your
-            device and your data. You meet the engine only if you build a page of your own.
+            <strong>WebVerse</strong> is a web page that opens 3D worlds, at{' '}
+            <a href={CLIENT_URL} target="_blank" rel="noopener noreferrer">webverse.fivesqd.com</a>. It starts at
+            home base, with doors into sample worlds, and opens any world whose address you give it. Drop a model
+            on it and you’re standing in that too. The browser supplies the rest: the back button, history,
+            bookmarks, the address bar. It runs on a phone, a laptop and a headset’s browser.
           </p>
+          <p>
+            Under it is <strong>StraightFour</strong>, the engine: rendering, loading, physics, and a sandbox that
+            keeps a world’s scripts away from your device and your data.
+          </p>
+          <picture><source media="(max-width: 600px)" srcSet="/images/webverse-home-base-worlds-phone.webp" /><img className="step-shot" src="/images/webverse-home-base-worlds.webp" alt="WebVerse on home base with its Worlds panel open: the city, the games room and Bring your own; the address bar below" width="1600" height="900" loading="lazy" /></picture>
         </div>
       </section>
 
@@ -119,11 +123,10 @@ const Technology = () => {
         <div className="container" style={{ maxWidth: '760px' }}>
           <h2>Making worlds with the tools you already use</h2>
           <p>
-            Keep your editor and the worlds you have. <strong>WorldKit</strong> is the set of
-            exporters that turn a scene into a world from the tool you already work in. The first is
-            the Blender add-on; models from other tools come in through Blender. Published worlds are
-            hosted on <strong>WorldHub</strong>, our one service, which also signs you in and lets you
-            choose who may enter. <Link to="/products/worldhub">About WorldHub &rarr;</Link>
+            Keep your editor and the worlds you have. Drop a Blender or SketchUp file, or a model exported
+            from anything else, into WebVerse and press Get a link. Or publish from inside Blender with{' '}
+            <strong>WorldKit</strong>, the add-on. Published worlds are hosted on <strong>WorldHub</strong>, our
+            one service, which also signs you in and lets you choose who may enter. <Link to="/products/worldhub">About WorldHub &rarr;</Link>
           </p>
         </div>
       </section>
