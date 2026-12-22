@@ -109,48 +109,56 @@ Your world is a web page.
 
 ## From Blender, with the add-on
 
-Publishing from inside Blender: install the add-on, sign in once, press
-**Save and Publish**. Publish again and the same link shows the new
-version.
+Publishing from inside Blender: install the add-on, press **Publish to
+WorldHub**, sign in once, press **Save and Publish**. Publish again and the
+same link shows the new version.
 
 [Get the add-on]({ADDON_URL})
 
-The Blender guide as it stood before 2026-12-11, step for step (button
-names checked against the add-on's source and the shipped zip on
-2026-11-11):
+The Blender guide for add-on 3.0.0, step for step (button names checked
+against the add-on's source and the released zip on 2026-12-22). The three
+screenshots of the earlier add-on are off the page until new ones are taken:
 
 #### What you need
 
 - Blender 4.5 or newer, free from blender.org.
-- The add-on: [download]({ADDON_URL}). It uses Node.js to build your world;
-  if Node.js is not installed, the panel offers **Get Node.js**.
+- The add-on: [download]({ADDON_URL}). That is all. It installs nothing else.
 
 #### Install the add-on
 
-[slot: Blender's Add-ons list with the VEML add-on ticked]
-1. In Blender: **Edit → Preferences → Add-ons**.
+[slot: Blender's Get Extensions page after Install from Disk]
+1. In Blender: **Edit → Preferences → Get Extensions**.
 2. Open the menu at the top right and choose **Install from Disk…**, then
    pick the file you downloaded.
-3. Tick **VEML Import/Export** to turn it on.
 
-Already had an older version? Remove it first, then install this one.
+Already had an older version? Remove it first: under **Add-ons** it is
+listed as veml_exporter. Then install this one and sign in again.
 
-#### Sign in once
+#### Choose WorldHub and sign in
 
-[slot: the add-on's Sign In button, and the browser tab it opens]
-In the add-on's preferences, press **Sign In**. Your browser opens
-WorldHub; sign in with Google, GitHub, or a link we email you, and Blender
-picks it up on its own. You stay signed in; there is a **Sign Out** beside
-it.
+[slot: the Save as My World box with Publish to WorldHub and Sign In (Opens Browser)]
+Save your .blend file. Open the **Scene** tab of the Properties editor and
+find the **VEML World** panel. In its **Save as My World** box, press
+**Publish to WorldHub**. A WorldHub account is free. Then press **Sign In
+(Opens Browser)**. Your browser opens WorldHub; sign in with Google,
+GitHub, or a link we email you, and Blender picks it up on its own. You
+stay signed in; **Sign Out** is in the add-on's preferences.
+
+If Blender says online access is off, turn on **Preferences → System →
+Network → Allow Online Access**.
 
 #### Publish
 
 [slot: the Save as My World box with Save and Publish, cropped at 2x]
-Save your .blend file, then open the **Scene** tab of the Properties
-editor and find the **VEML World** panel. In its **Save as My World** box,
-press **Save and Publish**. The first time takes a little longer. When it
-is done, your world opens in the browser. If you are not signed in, the
-box offers **Sign In** right there.
+In the same box, press **Save and Publish**. Your scene is uploaded to
+WorldHub. Blender stays usable while it saves, the bar at the bottom shows
+progress, and Esc cancels; the upload follows. When it is done, your world
+opens in the browser.
+
+You don't need WorldHub. Leave **Publish To** empty and the same button,
+**Save as My World**, writes your world to a folder you can put on any web
+host. There is also a download of the add-on with no addresses in it, on
+[the release page](https://github.com/Five-Squared-Interactive/WorldKit-VEML-Blender-Plugin/releases/latest).
 
 Where do people start? Select a camera, open its **Object** tab, and tick
 **VEML Entry Point** in the **VEML Entity** panel. Otherwise they start at

@@ -173,8 +173,8 @@ const FirstWorld = () => {
         <div className="container" style={{ maxWidth: '760px' }}>
           <h2>From Blender, with the add-on</h2>
           <p>
-            Publishing from inside Blender: install the add-on, sign in once, press{' '}
-            <strong>Save and Publish</strong>. Publish again and the same link shows the new version.
+            Publishing from inside Blender: install the add-on, press <strong>Publish to WorldHub</strong>, sign in
+            once, press <strong>Save and Publish</strong>. Publish again and the same link shows the new version.
           </p>
           <p><a href={ADDON_ZIP}>Get the add-on</a></p>
           <Step title="What you need">
@@ -184,39 +184,51 @@ const FirstWorld = () => {
                 <a href="https://www.blender.org/download/" target="_blank" rel="noopener noreferrer">blender.org</a>.
               </li>
               <li>
-                The add-on: <a href={ADDON_ZIP}>download</a>. It uses{' '}
-                <a href="https://nodejs.org/" target="_blank" rel="noopener noreferrer">Node.js</a> to build your
-                world; if Node.js is not installed, the panel offers <strong>Get Node.js</strong>.
+                The add-on: <a href={ADDON_ZIP}>download</a>. That is all. It installs nothing else.
               </li>
             </ul>
           </Step>
 
-          <Step title="Install the add-on" shot={{ src: '/images/blender-addons-list.webp', alt: "Blender's Preferences, Add-ons, filtered to VEML: the VEML Import/Export add-on, ticked" }}>
+          <Step title="Install the add-on">
             <ol style={listStyle}>
-              <li>In Blender: <strong>Edit → Preferences → Add-ons</strong>.</li>
+              <li>In Blender: <strong>Edit → Preferences → Get Extensions</strong>.</li>
               <li>
                 Open the menu at the top right and choose <strong>Install from Disk…</strong>, then pick the file you
                 downloaded.
               </li>
-              <li>Tick <strong>VEML Import/Export</strong> to turn it on.</li>
             </ol>
-            <p>Already had an older version? Remove it first, then install this one.</p>
-          </Step>
-
-          <Step title="Sign in once" shot={{ src: '/images/blender-sign-in.webp', alt: "The add-on's preferences in Blender, with the Sign In and Sign Out buttons" }}>
             <p>
-              In the add-on's preferences, press <strong>Sign In</strong>. Your browser opens WorldHub; sign in with
-              Google, GitHub, or a link we email you, and Blender picks it up on its own. You stay signed in; there is
-              a <strong>Sign Out</strong> beside it.
+              Already had an older version? Remove it first: under <strong>Add-ons</strong> it is listed as
+              veml_exporter. Then install this one and sign in again.
             </p>
           </Step>
 
-          <Step title="Publish" shot={{ src: '/images/blender-save-as-my-world.webp', alt: 'The Save as My World box in the Scene tab, with the Save and Publish button' }}>
+          <Step title="Choose WorldHub and sign in">
             <p>
-              Save your .blend file, then open the <strong>Scene</strong> tab of the Properties editor and find the{' '}
+              Save your .blend file. Open the <strong>Scene</strong> tab of the Properties editor and find the{' '}
               <strong>VEML World</strong> panel. In its <strong>Save as My World</strong> box, press{' '}
-              <strong>Save and Publish</strong>. The first time takes a little longer. When it is done, your world
-              opens in the browser. If you are not signed in, the box offers <strong>Sign In</strong> right there.
+              <strong>Publish to WorldHub</strong>. A WorldHub account is free. Then press{' '}
+              <strong>Sign In (Opens Browser)</strong>. Your browser opens WorldHub; sign in with Google, GitHub, or a
+              link we email you, and Blender picks it up on its own. You stay signed in; <strong>Sign Out</strong> is
+              in the add-on's preferences.
+            </p>
+            <p>
+              If Blender says online access is off, turn on{' '}
+              <strong>Preferences → System → Network → Allow Online Access</strong>.
+            </p>
+          </Step>
+
+          <Step title="Publish">
+            <p>
+              In the same box, press <strong>Save and Publish</strong>. Your scene is uploaded to WorldHub. Blender
+              stays usable while it saves, the bar at the bottom shows progress, and Esc cancels; the upload follows.
+              When it is done, your world opens in the browser.
+            </p>
+            <p>
+              You don't need WorldHub. Leave <strong>Publish To</strong> empty and the same button,{' '}
+              <strong>Save as My World</strong>, writes your world to a folder you can put on any web host. There is
+              also a download of the add-on with no addresses in it, on{' '}
+              <a href="https://github.com/Five-Squared-Interactive/WorldKit-VEML-Blender-Plugin/releases/latest" target="_blank" rel="noopener noreferrer">the release page</a>.
             </p>
             <p>
               Where do people start? Select a camera, open its <strong>Object</strong> tab, and tick{' '}
